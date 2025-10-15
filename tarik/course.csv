@@ -1,0 +1,102 @@
+course_id,course_name,course_teacher
+101,Introduction to Programming,501
+102,Data Structures and Algorithms,502
+103,Database Systems,503
+104,Computer Networks,504
+105,Operating Systems,505
+106,Software Engineering,506
+107,Artificial Intelligence,507
+108,Machine Learning,508
+109,Computer Graphics,509
+110,Digital Logic Design,510
+111,Discrete Mathematics,501
+112,Compiler Design,502
+113,Web Technologies,503
+114,Mobile Application Development,504
+115,Microprocessor and Assembly,505
+116,Information Security,506
+117,Data Communication,507
+118,Embedded Systems,508
+119,Cloud Computing,509
+120,Human-Computer Interaction,510
+121,Computer Architecture,501
+122,Parallel and Distributed Systems,502
+123,Pattern Recognition,503
+124,Digital Image Processing,504
+125,Natural Language Processing,505
+126,Big Data Analytics,506
+127,Computer Vision,507
+128,Cybersecurity Fundamentals,508
+129,IoT and Sensor Networks,509
+130,Deep Learning,510
+131,Game Development,501
+132,Virtual Reality Systems,502
+133,Blockchain Technology,503
+134,Quantum Computing,504
+135,Ethical Hacking,505
+136,Data Mining,506
+137,Reinforcement Learning,507
+138,Computer Simulation,508
+139,Cloud Infrastructure,509
+140,AI for Robotics,510
+141,Data Visualization,501
+142,Network Security,502
+143,Augmented Reality,503
+144,Compiler Optimization,504
+145,Advanced Algorithms,505
+146,Operating System Design,506
+147,Computer Vision for Medical Imaging,507
+148,Speech Processing,508
+149,Distributed Databases,509
+150,Advanced Software Engineering,510
+151,Programming in Python,501
+152,Web Development Frameworks,502
+153,AI Ethics and Policy,503
+154,Data Warehousing,504
+155,Computer Graphics II,505
+156,Applied Machine Learning,506
+157,Recommender Systems,507
+158,Cloud-native Architecture,508
+159,Digital Forensics,509
+160,AI for Edge Devices,510
+161,Computer Organization,501
+162,Computer Aided Design,502
+163,Blockchain for Security,503
+164,Deep Reinforcement Learning,504
+165,Network Programming,505
+166,Robotics Fundamentals,506
+167,Embedded AI Systems,507
+168,Data Science Tools,508
+169,Knowledge Representation,509
+170,Social Computing,510
+171,Operating System Internals,501
+172,Machine Perception,502
+173,AI-driven Automation,503
+174,Advanced Data Structures,504
+175,Pattern Mining,505
+176,Digital System Design,506
+177,Statistical Learning,507
+178,AI in Healthcare,508
+179,Autonomous Systems,509
+180,AI Project Design,510
+181,Data Ethics,501
+182,Real-Time Systems,502
+183,Mobile Computing,503
+184,AI for Education,504
+185,Cloud Security,505
+186,Generative AI Systems,506
+187,Smart City Systems,507
+188,AI Hardware Acceleration,508
+189,Quantum AI,509
+190,AI Entrepreneurship,510
+191,AI for Sustainability,501
+192,Multimedia Systems,502
+193,IoT Analytics,503
+194,Autonomous Vehicles,504
+195,Computational Linguistics,505
+196,Digital Signal Processing,506
+197,Data Governance,507
+198,AI and Ethics,508
+199,Human-AI Collaboration,509
+200,Advanced Computer Vision,510
+

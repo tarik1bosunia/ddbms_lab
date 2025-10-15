@@ -1,0 +1,7 @@
+student_id,subject_code,marks,grade,exam_year,exam_session
+1,CSE101,88,A,2024,Spring
+2,CSE101,76,B,2024,Spring
+3,CSE201,67,B,2024,Fall
+4,EEE110,59,C,2023,Fall
+5,BBA210,91,A,2025,Spring
+6,CSE201,72,B,2025,Spring

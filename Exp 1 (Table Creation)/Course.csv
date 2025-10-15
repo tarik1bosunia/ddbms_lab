@@ -1,0 +1,100 @@
+1,Introduction to Programming,3,1,101
+2,Data Structures,4,1,102
+3,Discrete Mathematics,3,1,103
+4,Digital Logic Design,3,1,104
+5,Database Systems,3,1,105
+6,Operating Systems,4,2,106
+7,Computer Networks,3,2,107
+8,Software Engineering,3,2,108
+9,Artificial Intelligence,4,3,109
+10,Machine Learning,4,3,110
+11,Computer Graphics,3,3,111
+12,Mobile Application Dev,3,4,112
+13,Web Technologies,3,4,113
+14,Cloud Computing,4,4,114
+15,Cyber Security,3,5,115
+16,Information Retrieval,3,5,116
+17,Compiler Design,4,5,117
+18,Theory of Computation,3,6,118
+19,Quantum Computing,4,6,119
+20,Bioinformatics,3,6,120
+21,Embedded Systems,4,7,101
+22,Data Mining,3,7,102
+23,Natural Language Processing,4,7,103
+24,Blockchain Technologies,3,8,104
+25,Computer Vision,4,8,105
+26,Big Data Analytics,4,8,106
+27,Neural Networks,3,9,107
+28,Game Development,3,9,108
+29,Ethical Hacking,3,9,109
+30,Robotics,4,10,110
+31,Virtual Reality,3,10,111
+32,Augmented Reality,3,10,112
+33,IoT Fundamentals,3,1,113
+34,Digital Forensics,3,1,114
+35,Cloud Security,4,1,115
+36,Deep Learning,4,2,116
+37,Parallel Computing,4,2,117
+38,Smart Grid Technology,3,2,118
+39,Human Computer Interaction,3,3,119
+40,Social Network Analysis,3,3,120
+41,Pattern Recognition,4,3,101
+42,Knowledge Engineering,3,4,102
+43,DevOps Engineering,3,4,103
+44,Agile Methodologies,3,4,104
+45,Web Security,3,5,105
+46,Digital Marketing,3,5,106
+47,Innovation Management,2,5,107
+48,Entrepreneurship,2,6,108
+49,UI/UX Design,3,6,109
+50,Game Theory,4,6,110
+51,Cryptography,4,7,111
+52,Smart Cities,3,7,112
+53,Multimedia Systems,3,7,113
+54,Simulation & Modeling,4,8,114
+55,Geographic IS,3,8,115
+56,Digital Signal Processing,4,8,116
+57,Speech Recognition,4,9,117
+58,Wireless Sensor Networks,3,9,118
+59,Information Theory,4,9,119
+60,Semantic Web,3,10,120
+61,Knowledge Discovery,3,10,101
+62,Data Warehousing,3,10,102
+63,E-commerce Technologies,3,1,103
+64,Virtual Machines,4,1,104
+65,Edge Computing,4,1,105
+66,Microprocessors,4,2,106
+67,IT Governance,3,2,107
+68,Distributed Systems,4,2,108
+69,System Programming,3,3,109
+70,Data Compression,4,3,110
+71,Mobile Networks,3,3,111
+72,Compiler Construction,4,4,112
+73,Cloud Architecture,4,4,113
+74,Service Computing,3,4,114
+75,Cognitive Computing,4,5,115
+76,Smart Devices,3,5,116
+77,User Research,3,5,117
+78,3D Modeling,3,6,118
+79,Digital Animation,3,6,119
+80,Graphics Programming,4,6,120
+81,Security Auditing,3,7,101
+82,Machine Perception,4,7,102
+83,Data Ethics,2,7,103
+84,Computational Thinking,3,8,104
+85,System Design,3,8,105
+86,Energy Informatics,3,8,106
+87,Green Computing,3,9,107
+88,Context-aware Systems,3,9,108
+89,Swarm Intelligence,3,9,109
+90,Spatial Computing,3,10,110
+91,Event-driven Architecture,4,10,111
+92,Software Testing,3,10,112
+93,Requirements Engineering,3,1,113
+94,Digital Entrepreneurship,3,1,114
+95,Automated Reasoning,4,1,115
+96,Real-time Systems,4,2,116
+97,Computational Biology,3,2,117
+98,Functional Programming,3,2,118
+99,Formal Verification,4,3,119
+100,Knowledge Representation,3,3,120
